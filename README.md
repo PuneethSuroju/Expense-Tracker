@@ -1,24 +1,24 @@
 # Expense Tracker
 
-This project lets you keep track of your expeneses
+This project lets you keep track of your expenses
 
 ## Features
 - Add expenses with item, company, price, date
 - View all logged expenses
 - See total spending
-- Data persits inside an SQLite database
+- Data is saved in an SQLite database
 
 ## How To Run
 - Needs python3 installed.
-- Command to run it.
+- Run: `python3 expense_tracker.py`
 
-## How To Play / Usage
+## Usage
 - Menu-driven: pick an option 1-4.
 **Option 1**
-- let's you add expense description such as the Item, Company, price, and Date.
+- Lets you add an expense with its item, company, price, and date.
 **Option 2**
-- Allows you to view all expenses added 
+- Shows all the expenses you have added. 
 **Option 3**
-- Lets you view the sum of all the expenses
-**Exit**
-- Leaves the options menu
+- Shows the total of all your expenses.
+**Option 4**
+- Exits the app.
